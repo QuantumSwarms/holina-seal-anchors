@@ -1,0 +1,32 @@
+{
+ "call_count": 1,
+ "created_utc": "20261209T152505Z",
+ "leaf_scheme": "sha256(0x00 || 'holina/seal-anchor/v1|sid|chain_hash|recording_sha256|receipt_sha256|sealed_at'); an entry with turns_root: sha256(0x00 || 'holina/seal-anchor/v2|sid|chain_hash|recording_sha256|receipt_sha256|sealed_at|turns_root')",
+ "leaves": [
+  "b71528ce2e06414f723671cf3930ba6982ccb1c2676e27843a4f107b32ae369e",
+  "cd8d27f89790fffab7dee28904f3f319b6a8129df3a3614673de97aa49590cd6"
+ ],
+ "merkle_root": "32f9fab766401155962148cae49e4a0be8af048ca7fd4f9c39611c936aec684a",
+ "node_scheme": "sha256(0x01 || left || right); odd node promoted, never duplicated",
+ "prev_anchor_root": "ff51803c45846d5985ae953592506236b3721c6884263166b1b678558997f8c5",
+ "redacted": "call identifiers and per-call digests are withheld; leaf hashes are sufficient to verify the root and any inclusion proof",
+ "tokens": [
+  {
+   "bytes": 6007,
+   "file": "20261209T152505Z.digicert.tsr",
+   "status": 0,
+   "tsa": "digicert",
+   "url": "http://timestamp.digicert.com"
+  },
+  {
+   "bytes": 6636,
+   "file": "20261209T152505Z.sectigo.tsr",
+   "status": 0,
+   "tsa": "sectigo",
+   "url": "http://timestamp.sectigo.com"
+  }
+ ],
+ "v": "holina/seal-anchor/v1",
+ "window_since_ms": 1796696702240,
+ "window_until_ms": 1796829902531
+}
