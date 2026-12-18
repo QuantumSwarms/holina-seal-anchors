@@ -1,0 +1,40 @@
+{
+ "call_count": 2,
+ "created_utc": "20261218T002805Z",
+ "leaf_scheme": "sha256(0x00 || 'holina/seal-anchor/v1|sid|chain_hash|recording_sha256|receipt_sha256|sealed_at'); an entry with turns_root: sha256(0x00 || 'holina/seal-anchor/v2|sid|chain_hash|recording_sha256|receipt_sha256|sealed_at|turns_root')",
+ "leaves": [
+  "aa596d548d6224af7a8e801981ed5ac46aeed41f1f7dcabd109d0431af5acb0f",
+  "77c217551208a5ed2d0711a765d3ca19ccfed0721cf08ce5dd717653d8908922",
+  "265eea3c4c129d60fd1999fc0105124ad6cb37c6c6d04f6f3dce25b5dd68c260"
+ ],
+ "merkle_root": "b1300924f86f7ca197065904a2f82f8d21b9653182bb61c2e4b42fb08828bc59",
+ "node_scheme": "sha256(0x01 || left || right); odd node promoted, never duplicated",
+ "prev_anchor_root": "247fd6f25600fa85b4d3720770150db9d7c71977e0b560d1d85a69cf0839a6ef",
+ "redacted": "call identifiers and per-call digests are withheld; leaf hashes are sufficient to verify the root and any inclusion proof",
+ "tokens": [
+  {
+   "bytes": 4662,
+   "file": "20261218T002805Z.freetsa.tsr",
+   "status": 0,
+   "tsa": "freetsa",
+   "url": "https://freetsa.org/tsr"
+  },
+  {
+   "bytes": 6007,
+   "file": "20261218T002805Z.digicert.tsr",
+   "status": 0,
+   "tsa": "digicert",
+   "url": "http://timestamp.digicert.com"
+  },
+  {
+   "bytes": 6636,
+   "file": "20261218T002805Z.sectigo.tsr",
+   "status": 0,
+   "tsa": "sectigo",
+   "url": "http://timestamp.sectigo.com"
+  }
+ ],
+ "v": "holina/seal-anchor/v1",
+ "window_since_ms": 1797546301672,
+ "window_until_ms": 1797553501690
+}
